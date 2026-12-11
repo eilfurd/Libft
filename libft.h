@@ -6,7 +6,7 @@
 /*   By: albaz <albaz@student.1337.ma>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 13:37:13 by albaz             #+#    #+#             */
-/*   Updated: 2026/12/11 16:09:57 by albaz            ###   ########.fr       */
+/*   Updated: 2026/12/11 16:13:09 by albaz            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,7 @@ typedef uint64_t __attribute__((may_alias)) t_u64;
 int ft_isdigit(int c);
 int ft_isalpha(int c);
 int ft_isalnum(int c);
+int ft_isascii(int c);
 
 size_t ft_strlen(const char* str);
 
